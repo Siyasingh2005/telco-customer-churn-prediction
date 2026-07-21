@@ -1,4 +1,13 @@
 # Customer Churn Prediction using Logistic Regression
+Author: SIYA SINGH
+Registration Number: 23MIP10030
+
+Application Number: IN26011506
+
+Batch Number: 1A
+
+Email ID: siya.23mip10030@vitbhopal.ac.in
+
 
 ## Objective
 To build a Logistic Regression model that predicts whether a telecom customer is likely to churn (leave the company), based on demographic information, account details, and service usage.
